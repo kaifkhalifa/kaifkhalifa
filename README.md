@@ -4,7 +4,7 @@
 
 <a href="https://github.com/kaifkhalifa"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4FC3F7&center=true&vCenter=true&width=520&lines=iOS+apps+in+Swift+%26+SwiftUI;Full-stack+web+with+TypeScript+%26+Python;IoT+with+ESP32+%26+MQTT;Shipping+side+projects+from+Boston" alt="Typing SVG" /></a>
 
-📍 Boston, MA &nbsp;·&nbsp; 🎓 Carroll School
+📍 Boston, MA &nbsp;·&nbsp; 🎓 Carroll School &nbsp;·&nbsp; 🌐 <a href="https://kaifkhalifa.github.io">kaifkhalifa.github.io</a>
 
 </div>
 

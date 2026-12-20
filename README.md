@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Kaif
 
-<!--
-**kaifkhalifa/kaifkhalifa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build apps and tools, from mobile apps to small experiments.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**PlatebyPlate** — an iPhone app for nutrition and fitness tracking.
+
+**Noble Qur'an App** — an app for reading the Qur'an.
+
+**[NeuralSerge](https://github.com/kaifkhalifa/NeuralSerge)** — a browser game where players activate neurons to create a path through a network.
+
+**[Collision Detection System](https://github.com/kaifkhalifa/Collision-Detection-System-CS410-SP2025)** — a team project using ESP32 sensors and MQTT to detect vehicle collisions and send mobile alerts.
+
+[kaifkhalifa.com](https://kaifkhalifa.com)
